@@ -1,0 +1,9 @@
+{
+  "Author": "andrewsosa",
+  "Name": "Wiki Button",
+  "InternalName": "WikiButton",
+  "Punchline": "Open items on the Console Games Wiki from the right-click menu.",
+  "Description": "Adds an \"Open on wiki\" option to item context menus, which opens the item's page on ffxiv.consolegameswiki.com.",
+  "Tags": ["wiki", "items", "context menu"],
+  "ApplicableVersion": "any"
+}
